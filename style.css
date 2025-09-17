@@ -1,0 +1,70 @@
+    .akapit{
+        font-size: 32px;
+        color: chartreuse;
+    }
+    #akapit2{
+        font-size: 1.25rem;
+        color: cyan;
+    }
+    p{
+        text-decoration: dotted;
+    }
+
+    #pojemnik{
+        width: 1280px; 
+        height: 800px;
+        background-color: darkred;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    #LewaStrona{
+        width: 50%;
+        height: 200px;
+        background-color: aqua;
+        float: left;
+    }
+    #PrawaStrona{
+        width: 50%;
+        height: 200px;
+        background-color: brown;
+        float: right;   
+    }
+    #Środek{
+        width: 100%;
+        height: 50px;
+        background-color: yellow;
+        clear:both;
+    }
+    #PrawyBok{
+        width: 200px;
+        height: 10%;
+        background-color: fuchsia;
+        float: right;
+    }
+    #PrawyŚrodek{
+        width: 200px;
+        height: 10%;
+        background-color: black;
+        float: right;
+    }
+    #PrawyDolny{
+        width: 200px;
+        height: 10%;
+        background-color: blue;
+        clear:  both;
+        float: right;
+    }
+    #LewyDolny{
+        width: 200px;
+        height: 10%;
+        background-color: green;
+        clear: both;
+        float: left;
+    }
+    #Maly1{
+        width: 100px;
+        height: 5%;
+        background-color: blue;
+        clear: ;
+        float: right;
+    }
